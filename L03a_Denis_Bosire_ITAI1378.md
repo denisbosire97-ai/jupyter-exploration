@@ -1,6 +1,6 @@
 # Lab 0 Journal: Colab and Other Tools Practice Run
 
-**Name:** [Your First Name] [Your Last Name]
+**Name:** Denis Bosire
 **Course:** ITAI 1378
 **Date:** 2026-01-21
 
